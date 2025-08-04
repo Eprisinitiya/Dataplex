@@ -1,0 +1,10 @@
+USE master;
+
+CREATE DATABASE Dataplex;
+USE Dataplex;
+
+CREATE SCHEMA bronze;
+GO
+CREATE SCHEMA silver;
+GO
+CREATE SCHEMA gold;
